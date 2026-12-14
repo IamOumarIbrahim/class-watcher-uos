@@ -14,10 +14,10 @@
 
 ## What it does
 
-- **Instant seat alerts:** Delivers instant push notifications to your phone via ntfy, Windows desktop popups, and optional email alerts when class seats open.
-- **Zero-login public browsing:** Queries the public University of Sharjah (UoS) Banner class schedule directly without requiring student account passwords or multi-factor authentication (MFA).
-- **Linked bundle tracking:** Tracks linked lecture and lab requirements together and prioritizes complete section pairs over partial openings.
-- **Accurate seat parsing:** Distinguishes genuine registration seats from waitlist availability to prevent false alarms.
+- **Instant seat alerts:** Sends phone, desktop, and email notifications.
+- **Zero-login browsing:** Queries public class schedules without passwords.
+- **Linked bundle tracking:** Tracks matched lecture and lab pairs together.
+- **Accurate seat parsing:** Distinguishes genuine open seats from waitlists.
 
 ## Quick start
 
